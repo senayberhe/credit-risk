@@ -1,7 +1,7 @@
 [project]
 name = "credit-risk-modeling"
 version = "0.1.0"
-description = "Credit risk modeling in Python — Udemy course companion project"
+description = "Credit risk modeling in Python: PD, LGD, EAD and Expected Loss on LendingClub loans"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

@@ -4,8 +4,6 @@
 
 > How much is this loan portfolio expected to lose? A full credit risk model on 466,285 LendingClub loans (2007-2014): a PD scorecard, a two-stage LGD model, an EAD model, the portfolio's Expected Loss, and a stability check against 2015 applicants.
 
-Built alongside the Udemy course **"Credit Risk Modeling in Python"**.
-
 ---
 
 ## Key results
